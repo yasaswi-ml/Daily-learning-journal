@@ -15,5 +15,6 @@ as an aspiring AI/ML Engineer.
 
 | Date | Topics Learned |
 |---|---|
-| 25-Nov-2026 | Python Type Hints, TypeVar |
-| 26-Nov-2026 | Python Generics |
+| Python Type Hints, TypeVar |
+| Python Generics |
+|pydantic and data classes practice|
