@@ -13,8 +13,8 @@ as an aspiring AI/ML Engineer.
 
 ## 📅 Daily Learning Log
 
-| Date | Topics Learned |
-|---|---|
+ |Topics Learned |
+|---|
 | Python Type Hints, TypeVar |
 | Python Generics |
 |pydantic and data classes practice|
